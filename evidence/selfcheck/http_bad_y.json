@@ -1,0 +1,4 @@
+{
+  "ok": false,
+  "error": "center y for electrode A must be an integer in [3,13], got 2"
+}

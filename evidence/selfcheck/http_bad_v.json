@@ -1,0 +1,4 @@
+{
+  "ok": false,
+  "error": "step 1: voltage source must be finite in [-3,3] V"
+}

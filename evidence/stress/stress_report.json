@@ -1,0 +1,298 @@
+{
+  "url": "http://127.0.0.1:18086",
+  "y_sweep": [
+    {
+      "y": [
+        3,
+        3,
+        3
+      ],
+      "elapsed_s": 1.525,
+      "b_fine": [
+        0.621078,
+        1.649142,
+        -0.390315
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        4,
+        4,
+        4
+      ],
+      "elapsed_s": 1.501,
+      "b_fine": [
+        0.758952,
+        1.647313,
+        -0.443004
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        5,
+        5,
+        5
+      ],
+      "elapsed_s": 1.567,
+      "b_fine": [
+        0.844738,
+        1.642009,
+        -0.470897
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        6,
+        6,
+        6
+      ],
+      "elapsed_s": 1.533,
+      "b_fine": [
+        0.896617,
+        1.637527,
+        -0.485788
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        7,
+        7,
+        7
+      ],
+      "elapsed_s": 1.695,
+      "b_fine": [
+        0.924457,
+        1.634779,
+        -0.493103
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        8,
+        8,
+        8
+      ],
+      "elapsed_s": 1.283,
+      "b_fine": [
+        0.933229,
+        1.633869,
+        -0.495304
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        9,
+        9,
+        9
+      ],
+      "elapsed_s": 1.463,
+      "b_fine": [
+        0.924457,
+        1.634779,
+        -0.493103
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        10,
+        10,
+        10
+      ],
+      "elapsed_s": 1.456,
+      "b_fine": [
+        0.896617,
+        1.637527,
+        -0.485788
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        11,
+        11,
+        11
+      ],
+      "elapsed_s": 1.508,
+      "b_fine": [
+        0.844738,
+        1.642009,
+        -0.470897
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        12,
+        12,
+        12
+      ],
+      "elapsed_s": 1.474,
+      "b_fine": [
+        0.758952,
+        1.647313,
+        -0.443004
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        13,
+        13,
+        13
+      ],
+      "elapsed_s": 1.584,
+      "b_fine": [
+        0.621078,
+        1.649142,
+        -0.390315
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        3,
+        8,
+        13
+      ],
+      "elapsed_s": 1.456,
+      "b_fine": [
+        0.335838,
+        1.88654,
+        -0.370576
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        13,
+        8,
+        3
+      ],
+      "elapsed_s": 1.476,
+      "b_fine": [
+        0.335838,
+        1.88654,
+        -0.370576
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "y": [
+        5,
+        11,
+        4
+      ],
+      "elapsed_s": 1.481,
+      "b_fine": [
+        0.378865,
+        1.759122,
+        -0.051555
+      ],
+      "skipped": [
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "long_sequences": [
+    {
+      "seed": 20261212,
+      "y": [
+        8,
+        8,
+        8
+      ],
+      "steps": 32,
+      "elapsed_s": 1.295,
+      "skipped": 13,
+      "bookkeeping_errors": [],
+      "final_b_fine": -0.746206302052
+    },
+    {
+      "seed": 42,
+      "y": [
+        3,
+        8,
+        13
+      ],
+      "steps": 32,
+      "elapsed_s": 1.484,
+      "skipped": 8,
+      "bookkeeping_errors": [],
+      "final_b_fine": 0.253856678356
+    },
+    {
+      "seed": 7,
+      "y": [
+        13,
+        13,
+        13
+      ],
+      "steps": 32,
+      "elapsed_s": 1.566,
+      "skipped": 9,
+      "bookkeeping_errors": [],
+      "final_b_fine": -0.812
+    }
+  ]
+}

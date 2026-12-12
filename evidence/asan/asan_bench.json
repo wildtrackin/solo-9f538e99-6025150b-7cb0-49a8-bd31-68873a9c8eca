@@ -1,0 +1,184 @@
+{
+  "tool": "cap_probe_bench",
+  "version": "1.0.0",
+  "y": [
+    8,
+    8,
+    8
+  ],
+  "grid": {
+    "coarse_intervals": 128,
+    "fine_intervals": 256
+  },
+  "peak_rss_kib": 501592,
+  "anchor_expected_fine": [
+    0.932,
+    1.631,
+    -0.493
+  ],
+  "tolerance_v": 0.005,
+  "passed": false,
+  "steps": [
+    {
+      "index": 1,
+      "skipped": false,
+      "b_voltage_coarse": 0.935393255175,
+      "b_voltage_fine": 0.933229038598,
+      "anchor_fine": 0.932,
+      "anchor_error_v": 0.00122903859795,
+      "voltage_coarse": [
+        0.935393255175,
+        0.935393255175,
+        3
+      ],
+      "charge_coarse": [
+        2.40057132014,
+        -2.40057132014,
+        12.068289612
+      ],
+      "voltage_fine": [
+        0.933229038598,
+        0.933229038598,
+        3
+      ],
+      "charge_fine": [
+        2.38936618507,
+        -2.38936618507,
+        12.0381012479
+      ],
+      "state_charge": [
+        2.40057132014,
+        -2.40057132014,
+        12.068289612
+      ]
+    },
+    {
+      "index": 2,
+      "skipped": true,
+      "b_voltage_coarse": 1.62987876729,
+      "b_voltage_fine": 1.63386860086,
+      "anchor_fine": 1.631,
+      "anchor_error_v": 0.0028686008625,
+      "voltage_coarse": [
+        0,
+        1.62987876729,
+        1.62987876729
+      ],
+      "charge_coarse": [
+        -3.01437282764,
+        5.05002810743,
+        4.61769018438
+      ],
+      "voltage_fine": [
+        0,
+        1.63386860086,
+        1.63386860086
+      ],
+      "charge_fine": [
+        -3.00739848243,
+        5.0473894875,
+        4.62032880432
+      ],
+      "state_charge": [
+        2.40057132014,
+        -2.40057132014,
+        12.068289612
+      ]
+    },
+    {
+      "index": 3,
+      "skipped": false,
+      "b_voltage_coarse": -0.493470127914,
+      "b_voltage_fine": -0.495303577153,
+      "anchor_fine": -0.493,
+      "anchor_error_v": -0.00230357715286,
+      "voltage_coarse": [
+        0,
+        -0.493470127914,
+        0
+      ],
+      "charge_coarse": [
+        0.871599922858,
+        -2.40057132014,
+        0.871599922977
+      ],
+      "voltage_fine": [
+        0,
+        -0.495303577153,
+        0
+      ],
+      "charge_fine": [
+        0.870466593861,
+        -2.40057132014,
+        0.870466593718
+      ],
+      "state_charge": [
+        0.871599922858,
+        -2.40057132014,
+        0.871599922977
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "anchor_step_1",
+      "pass": true,
+      "detail": "B_fine=+0.933229 V expected +0.932 err=+0.001229 V (tol 0.005)"
+    },
+    {
+      "name": "anchor_step_2",
+      "pass": true,
+      "detail": "B_fine=+1.633869 V expected +1.631 err=+0.002869 V (tol 0.005)"
+    },
+    {
+      "name": "anchor_step_3",
+      "pass": true,
+      "detail": "B_fine=-0.495304 V expected -0.493 err=-0.002304 V (tol 0.005)"
+    },
+    {
+      "name": "skip_pattern_step_1",
+      "pass": true,
+      "detail": "skipped=false (fine |B|=0.933229)"
+    },
+    {
+      "name": "skip_pattern_step_2",
+      "pass": true,
+      "detail": "skipped=true (fine |B|=1.633869)"
+    },
+    {
+      "name": "skip_pattern_step_3",
+      "pass": true,
+      "detail": "skipped=false (fine |B|=0.495304)"
+    },
+    {
+      "name": "commit_step1_charges",
+      "pass": true,
+      "detail": "|state qB - returned qB|=0.000000"
+    },
+    {
+      "name": "skip_step2_holds_state",
+      "pass": true,
+      "detail": "max state drift after skipped step=0.000000"
+    },
+    {
+      "name": "step3_carries_step1_qB",
+      "pass": true,
+      "detail": "Q_B(step3)=-2.400571 qB(step1)=-2.400571 drift=0.000000"
+    },
+    {
+      "name": "commit_step3_charges",
+      "pass": true,
+      "detail": "|state qB after step3 - returned qB|=0.000000"
+    },
+    {
+      "name": "cg_residuals",
+      "pass": true,
+      "detail": "max relative PCG residual=0.000000"
+    },
+    {
+      "name": "memory_under_64MiB",
+      "pass": false,
+      "detail": "peak RSS=501592 KiB (489.835938 MiB)"
+    }
+  ]
+}

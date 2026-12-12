@@ -1,0 +1,25 @@
+# Docker Compose for the cap_probe trial-calculation service.
+#   docker compose up --build
+# then:
+#   curl -sS http://127.0.0.1:8080/healthz
+#   curl -sS -X POST http://127.0.0.1:8080/api/v1/solve \
+#        -H 'Content-Type: application/json' \
+#        --data @examples/canonical_request.json
+services:
+  cap-probe:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cap-probe-service:1.0.0
+    container_name: cap-probe-service
+    ports:
+      - "${HOST_PORT:-8080}:8080"
+    environment:
+      - PORT=8080
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "/app/cap_probe_service", "--healthcheck", "--port", "8080"]
+      interval: 5s
+      timeout: 3s
+      start_period: 15s
+      retries: 20

@@ -1,0 +1,25 @@
+{
+  "y": [8, 8, 8],
+  "grid": { "coarse_intervals": 128, "refine_factor": 2 },
+  "steps": [
+    {
+      "groups": [
+        { "electrodes": ["A", "B"], "mode": "float" },
+        { "electrodes": ["C"], "mode": "voltage", "voltage": 3.0 }
+      ]
+    },
+    {
+      "groups": [
+        { "electrodes": ["B", "C"], "mode": "float" },
+        { "electrodes": ["A"], "mode": "voltage", "voltage": 0.0 }
+      ]
+    },
+    {
+      "groups": [
+        { "electrodes": ["B"], "mode": "float" },
+        { "electrodes": ["A"], "mode": "voltage", "voltage": 0.0 },
+        { "electrodes": ["C"], "mode": "voltage", "voltage": 0.0 }
+      ]
+    }
+  ]
+}

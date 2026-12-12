@@ -1,0 +1,6 @@
+loaded /workspace/build/libcap_probe.so version 1.0.0
+step 1: B_fine=+0.933229 err=+0.001229 skipped=0 [PASS]
+step 2: B_fine=+1.633869 err=+0.002869 skipped=1 [PASS]
+step 3: B_fine=-0.495304 err=-0.002304 skipped=0 [PASS]
+retention drift=0.000e+00 [PASS]
+CTYPES FFI CHECK PASSED

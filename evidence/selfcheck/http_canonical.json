@@ -1,0 +1,171 @@
+{
+  "ok": true,
+  "tool": "cap_probe_service",
+  "version": "1.0.0",
+  "y": [
+    8,
+    8,
+    8
+  ],
+  "grid": {
+    "coarse_intervals": 128,
+    "fine_intervals": 256,
+    "refine_factor": 2
+  },
+  "gate_voltage_v": 1,
+  "steps": [
+    {
+      "index": 1,
+      "skipped": false,
+      "electrodes": [
+        {
+          "name": "A",
+          "voltage": 0.935393255175,
+          "charge": 2.40057132014
+        },
+        {
+          "name": "B",
+          "voltage": 0.935393255175,
+          "charge": -2.40057132014
+        },
+        {
+          "name": "C",
+          "voltage": 3,
+          "charge": 12.068289612
+        }
+      ],
+      "voltage_coarse": [
+        0.935393255175,
+        0.935393255175,
+        3
+      ],
+      "charge_coarse": [
+        2.40057132014,
+        -2.40057132014,
+        12.068289612
+      ],
+      "voltage_fine": [
+        0.933229038598,
+        0.933229038598,
+        3
+      ],
+      "charge_fine": [
+        2.38936618507,
+        -2.38936618507,
+        12.0381012479
+      ],
+      "b_voltage_coarse": 0.935393255175,
+      "b_voltage_fine": 0.933229038598,
+      "state_charge": [
+        2.40057132014,
+        -2.40057132014,
+        12.068289612
+      ],
+      "floating_group_q": [
+        0
+      ]
+    },
+    {
+      "index": 2,
+      "skipped": true,
+      "electrodes": [
+        {
+          "name": "A",
+          "voltage": 0,
+          "charge": -3.01437282764
+        },
+        {
+          "name": "B",
+          "voltage": 1.62987876729,
+          "charge": 5.05002810743
+        },
+        {
+          "name": "C",
+          "voltage": 1.62987876729,
+          "charge": 4.61769018438
+        }
+      ],
+      "voltage_coarse": [
+        0,
+        1.62987876729,
+        1.62987876729
+      ],
+      "charge_coarse": [
+        -3.01437282764,
+        5.05002810743,
+        4.61769018438
+      ],
+      "voltage_fine": [
+        0,
+        1.63386860086,
+        1.63386860086
+      ],
+      "charge_fine": [
+        -3.00739848243,
+        5.0473894875,
+        4.62032880432
+      ],
+      "b_voltage_coarse": 1.62987876729,
+      "b_voltage_fine": 1.63386860086,
+      "state_charge": [
+        2.40057132014,
+        -2.40057132014,
+        12.068289612
+      ],
+      "floating_group_q": [
+        9.66771829182
+      ]
+    },
+    {
+      "index": 3,
+      "skipped": false,
+      "electrodes": [
+        {
+          "name": "A",
+          "voltage": 0,
+          "charge": 0.871599922858
+        },
+        {
+          "name": "B",
+          "voltage": -0.493470127914,
+          "charge": -2.40057132014
+        },
+        {
+          "name": "C",
+          "voltage": 0,
+          "charge": 0.871599922977
+        }
+      ],
+      "voltage_coarse": [
+        0,
+        -0.493470127914,
+        0
+      ],
+      "charge_coarse": [
+        0.871599922858,
+        -2.40057132014,
+        0.871599922977
+      ],
+      "voltage_fine": [
+        0,
+        -0.495303577153,
+        0
+      ],
+      "charge_fine": [
+        0.870466593861,
+        -2.40057132014,
+        0.870466593718
+      ],
+      "b_voltage_coarse": -0.493470127914,
+      "b_voltage_fine": -0.495303577153,
+      "state_charge": [
+        0.871599922858,
+        -2.40057132014,
+        0.871599922977
+      ],
+      "floating_group_q": [
+        -2.40057132014
+      ]
+    }
+  ]
+}

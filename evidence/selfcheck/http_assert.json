@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "step_count_3",
+      "pass": true,
+      "detail": "got 3 steps"
+    },
+    {
+      "name": "anchor_step_1",
+      "pass": true,
+      "detail": "B_fine=0.933229039 expected=+0.932 err=+0.001229 V"
+    },
+    {
+      "name": "skip_pattern_step_1",
+      "pass": true,
+      "detail": "skipped=False expected=False"
+    },
+    {
+      "name": "anchor_step_2",
+      "pass": true,
+      "detail": "B_fine=1.633868601 expected=+1.631 err=+0.002869 V"
+    },
+    {
+      "name": "skip_pattern_step_2",
+      "pass": true,
+      "detail": "skipped=True expected=True"
+    },
+    {
+      "name": "anchor_step_3",
+      "pass": true,
+      "detail": "B_fine=-0.495303577 expected=-0.493 err=-0.002304 V"
+    },
+    {
+      "name": "skip_pattern_step_3",
+      "pass": true,
+      "detail": "skipped=False expected=False"
+    },
+    {
+      "name": "step3_floating_Q_equals_step1_qB",
+      "pass": true,
+      "detail": "Q_B(step3)=-2.400571320140 qB(step1)=-2.400571320140 drift=0.000e+00"
+    },
+    {
+      "name": "skipped_step2_holds_state",
+      "pass": true,
+      "detail": "max state drift across skip=0.000e+00"
+    },
+    {
+      "name": "passed_step_commits_returned_charges",
+      "pass": true,
+      "detail": "commit drift step1=0.000e+00"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+cap_probe bench v1.0.0  y=(8,8,8)  grid N=128 / 256
+----------------------------------------------------------------------------
+step skip  B_coarse(V)  B_fine(V)   anchor(V)  err(mV)
+1     no     +0.935393  +0.933229    +0.932    +1.229
+2     YES    +1.629879  +1.633869    +1.631    +2.869
+3     no     -0.493470  -0.495304    -0.493    -2.304
+----------------------------------------------------------------------------
+step 1 charge/unit-length (coarse): A=+2.400571 B=-2.400571 C=+12.068290
+step 2 charge/unit-length (coarse): A=-3.014373 B=+5.050028 C=+4.617690
+step 3 charge/unit-length (coarse): A=+0.871600 B=-2.400571 C=+0.871600
+peak RSS: 21776 KiB (21.2656 MiB)
+checks:
+  [PASS] anchor_step_1 — B_fine=+0.933229 V expected +0.932 err=+0.001229 V (tol 0.005)
+  [PASS] anchor_step_2 — B_fine=+1.633869 V expected +1.631 err=+0.002869 V (tol 0.005)
+  [PASS] anchor_step_3 — B_fine=-0.495304 V expected -0.493 err=-0.002304 V (tol 0.005)
+  [PASS] skip_pattern_step_1 — skipped=false (fine |B|=0.933229)
+  [PASS] skip_pattern_step_2 — skipped=true (fine |B|=1.633869)
+  [PASS] skip_pattern_step_3 — skipped=false (fine |B|=0.495304)
+  [PASS] commit_step1_charges — |state qB - returned qB|=0.000000
+  [PASS] skip_step2_holds_state — max state drift after skipped step=0.000000
+  [PASS] step3_carries_step1_qB — Q_B(step3)=-2.400571 qB(step1)=-2.400571 drift=0.000000
+  [PASS] commit_step3_charges — |state qB after step3 - returned qB|=0.000000
+  [PASS] cg_residuals — max relative PCG residual=0.000000
+  [PASS] memory_under_64MiB — peak RSS=21776 KiB (21.265625 MiB)
+ALL CHECKS PASSED

@@ -1,0 +1,6 @@
+C link check via 1.0.0
+step 1: B_fine=+0.933229 expected=+0.932 err=+0.001229 skip=0 (expect 0) [PASS]
+step 2: B_fine=+1.633869 expected=+1.631 err=+0.002869 skip=1 (expect 1) [PASS]
+step 3: B_fine=-0.495304 expected=-0.493 err=-0.002304 skip=0 (expect 0) [PASS]
+retention drift step3-QB vs step1-qB = 0.000e+00 [PASS]
+C LINK CHECK PASSED

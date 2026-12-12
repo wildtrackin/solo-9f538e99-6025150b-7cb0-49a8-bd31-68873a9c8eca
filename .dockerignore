@@ -1,0 +1,16 @@
+.git
+.gitignore
+evidence
+output
+build
+*.o
+*.d
+*.a
+*.so
+*.so.*
+cap_probe_bench
+cap_probe_service
+link_check
+/tmp
+*.log
+.DS_Store
